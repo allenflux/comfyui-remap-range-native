@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-remap-range-native"
+version = "0.1.0"
+description = "Remap black and white levels with a precompiled native kernel from the ComfyUI-Image-Filters Remap Range node."
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-remap-range-native"
+Upstream = "https://github.com/spacepxl/ComfyUI-Image-Filters/tree/d507c033dabe7113a4c64e4dbc384f3c8679af8e"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "Remap Range (Native)"
+Icon = ""
